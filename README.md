@@ -1,5 +1,8 @@
 # Timeline Truth
 
+> **Archived (December 2026).** This project is no longer maintained. The code
+> stays here for reference, and no further releases are planned.
+
 Status: v0.4.0 public release. MIT licensed. Requires Node.js 22 or newer.
 
 Releases are published from an exact, version-checked release tag after the
